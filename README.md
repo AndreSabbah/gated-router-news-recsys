@@ -53,7 +53,6 @@ behaviors.tsv / news.tsv
 ```
 
 ### The gate (core contribution)
-Fitted on the **training split only** (no leakage):
 1. For each cluster, estimate every user's baseline quality: the NDCG@10 of the cluster's default model on their training impressions.
 2. Define **under-served** users as the bottom 10% of baseline quality.
 3. Pick the feature most negatively correlated with quality (from history length, entropy, popularity bias, SVD/EASE coverage) and set a threshold from the under-served tail.
